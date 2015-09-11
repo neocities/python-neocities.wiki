@@ -17,4 +17,4 @@ Also, I was unable to instantiate an object using the snippet provided. Not sure
                 return obj(user, passwd)
 
 
-    nc = getNC('hypnoticdreams','cite Egypt shy 45th spit mega')
+    nc = getNC('site','pwd')
